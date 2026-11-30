@@ -1,0 +1,51 @@
+# CMake build directories
+/build/
+/build-*/
+/out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+Makefile
+Testing/
+
+# Compiled files and binaries
+*.o
+*.obj
+*.so
+*.so.*
+*.a
+*.lib
+*.dll
+*.dylib
+*.exe
+pipeline
+unit_tests
+
+# Debug and coverage output
+*.log
+*.gcda
+*.gcno
+*.gcov
+core
+core.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+.vs/
+*.sln
+*.user
+.cache/
+.clangd/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
+venv/
+.venv/
